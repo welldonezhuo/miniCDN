@@ -1,0 +1,6 @@
+*.mp4
+*.ts
+*.m3u8
+/cache/
+/data/
+.DS_Store
